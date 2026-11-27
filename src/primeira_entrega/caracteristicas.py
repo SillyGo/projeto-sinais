@@ -60,8 +60,8 @@ def time_features(signal, fs=FS):
 
 bands = [(0, 500), (500, 2000), (2000, 5000)]
 
-def window_features(signal, condition, source_file, fs=FS):
-    n_window = int(round(fs * WINDOW_S))
+def window_features(signal, condition, source_file, fs=FS, window_s=WINDOW_S):
+    n_window = int(round(fs * window_s))
     rows = []
     signal = np.asarray(signal, dtype=float).squeeze()
 
