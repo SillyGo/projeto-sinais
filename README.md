@@ -1,2 +1,4 @@
 # projeto-sinais
-This is a machine learning / signals and systems project for studying drone vibrations and identifying flaws
+
+A primeira entrega contém análises no domínio do tempo e frequência.
+A segunda entrega contém treinamentos e classificação com modelos de machine learning.
